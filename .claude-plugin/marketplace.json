@@ -1,8 +1,8 @@
 {
   "name": "stefanlemmen",
   "owner": {
-    "name": "Matt Pocock",
-    "url": "https://www.aihero.dev"
+    "name": "Stefan Lemmen",
+    "url": "https://github.com/stefanlemmen"
   },
   "description": "Stefan Lemmen's personal skills, based on Matt Pocock's skills, as an installable Claude Code plugin.",
   "plugins": [
