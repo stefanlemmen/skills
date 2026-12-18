@@ -1,1 +1,1 @@
-Whenever you add, rename, or remove a skill in this folder, update both `README.md` here (one line per skill, in the format `- **[name](./name/SKILL.md)**: one-line description`) and the `skills` array in `.claude-plugin/plugin.json`, then run `npm run check-frontmatter` and `claude plugin validate . --strict`.
+When you add, rename, or remove a skill in this folder, follow the `stefanlemmen/` rules in the root `AGENTS.md`.
