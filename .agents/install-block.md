@@ -27,7 +27,7 @@ Nobody has run Auggie, Droid, Qwen or Goose against this repo, so they stay on s
 
 ```bash
 claude plugin marketplace add stefanlemmen/skills
-claude plugin install stefanlemmen-skills@lemmen
+claude plugin install stefanlemmen-skills@stefanlemmen
 ```
 
 Updates itself by default.
@@ -40,7 +40,7 @@ Updates itself by default.
 
 ```bash
 codex plugin marketplace add stefanlemmen/skills
-codex plugin add stefanlemmen-skills@lemmen
+codex plugin add stefanlemmen-skills@stefanlemmen
 ```
 
 Updates itself at startup.
@@ -55,7 +55,7 @@ Use the marketplace, not `copilot plugin install stefanlemmen/skills`. Copilot h
 
 ```bash
 copilot plugin marketplace add stefanlemmen/skills
-copilot plugin install stefanlemmen-skills@lemmen
+copilot plugin install stefanlemmen-skills@stefanlemmen
 ```
 
 Then, once, add to `~/.copilot/settings.json`:
