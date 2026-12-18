@@ -7,7 +7,7 @@ Browser output is the heaviest thing in a session: one screenshot or full `read_
 
 ## 1. Dispatch
 
-Hand the browser work to a `general-purpose` subagent via the Agent tool, started with a fresh context window (not a fork of this conversation), with `model: "sonnet"` and `effort: "low"`. The prompt carries:
+Hand the browser work to a `general-purpose` subagent via the Agent tool, started with a fresh context window (not a fork of this conversation), with `model: "haiku"` and `effort: "high"`. The prompt carries:
 
 - the URL (for local work: confirm the dev server is up first, e.g. `curl -sI localhost:3000`)
 - the flow to run and the **expectations** to check, each one a concrete observable ("success message visible", "no console errors", "form resets")
