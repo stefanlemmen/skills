@@ -13,8 +13,8 @@ In Claude Code, the simplest fix is to turn the built-ins off: set `"disableBund
 Otherwise, the way through is namespaced invocation. The Claude Code plugin exposes every skill under its plugin name, so you can always reach ours explicitly:
 
 ```
-/mattpocock-skills:research
-/mattpocock-skills:code-review
+/stefanlemmen-skills:research
+/stefanlemmen-skills:code-review
 ```
 
 If you installed with skills.sh, the files are yours: rename the folder and the `name:` field in your copy.

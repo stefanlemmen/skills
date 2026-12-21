@@ -51,3 +51,11 @@ On Codex 0.161.0, the `@mattpocock` marketplace install loads the promoted model
 `@mattpocock` is now the lead route on Codex, Copilot and VS Code, at the cost of a one-time opt-in on Copilot. Claude Code stays on `claude-plugins-official`, as in the 2026-08-05 update, because it auto-updates by default and needs no `marketplace add`.
 
 The version invariant above now applies to every managed route. `npm run version` already keeps it by running `scripts/sync-plugin-version.mjs`. `marketplace.json` has no `version` field, so it can't drift.
+
+## Update, 2026-12-21: personal fork
+
+This repo is now a personal fork, `stefanlemmen/skills`. `claude-plugins-official` serves upstream's `mattpocock-skills`, so every managed route, Claude Code included, installs `stefanlemmen-skills` from this repo's own `stefanlemmen` marketplace. That brings back the `marketplace add` → `install` path from the original decision.
+
+The Release workflow only runs upstream. The fork keeps upstream's version, so installed users get an update when an upstream merge brings in a new `version`.
+
+Not verified yet: a fresh install from the `stefanlemmen` marketplace.
