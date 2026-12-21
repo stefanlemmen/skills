@@ -10,7 +10,7 @@ Every managed route installs from this repo's own marketplace, `.claude-plugin/m
 
 | Agent         | Route                            | Updates itself?                                                  |
 | ------------- | -------------------------------- | ---------------------------------------------------------------- |
-| Claude Code   | `@stefanlemmen` marketplace      | Yes, by default                                                  |
+| Claude Code   | `@stefanlemmen` marketplace      | Yes, after a one-time auto-update toggle in `/plugin`            |
 | Codex         | `@stefanlemmen` marketplace      | Yes, at startup, by default                                      |
 | Copilot CLI   | `@stefanlemmen` marketplace      | Yes, after a one-time `autoUpdate: true`                         |
 | VS Code       | Chat: Install Plugin From Source | Yes, daily, by default                                           |
@@ -30,7 +30,7 @@ claude plugin marketplace add stefanlemmen/skills
 claude plugin install stefanlemmen-skills@stefanlemmen
 ```
 
-Updates itself by default.
+Then, once, turn on auto-update for `stefanlemmen` in `/plugin` under Marketplaces.
 
 </canonical-block>
 

@@ -34,7 +34,7 @@ claude plugin marketplace add stefanlemmen/skills
 claude plugin install stefanlemmen-skills@stefanlemmen
 ```
 
-Updates itself by default.
+Then, once, turn on auto-update for `stefanlemmen` in `/plugin` under Marketplaces.
 
 </details>
 
