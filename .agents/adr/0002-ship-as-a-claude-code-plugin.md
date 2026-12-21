@@ -56,6 +56,6 @@ The version invariant above now applies to every managed route. `npm run version
 
 This repo is now a personal fork, `stefanlemmen/skills`. `claude-plugins-official` serves upstream's `mattpocock-skills`, so every managed route, Claude Code included, installs `stefanlemmen-skills` from this repo's own `stefanlemmen` marketplace. That brings back the `marketplace add` → `install` path from the original decision.
 
-The Release workflow only runs upstream. The fork keeps upstream's version, so installed users get an update when an upstream merge brings in a new `version`.
+The Release workflow only runs upstream. An upstream merge brings in upstream's `version`, and the fork marks its own releases as `<upstream version>-sl.N`.
 
 Not verified yet: a fresh install from the `stefanlemmen` marketplace.

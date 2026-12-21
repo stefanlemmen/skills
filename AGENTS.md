@@ -11,6 +11,8 @@ Every skill in `engineering/` or `productivity/` (the **promoted** buckets) must
 
 Install commands are copied verbatim from [.agents/install-block.md](./.agents/install-block.md). `.claude-plugin/marketplace.json` is the repo's own marketplace. Every managed install route uses it, Claude Code included. Run `claude plugin validate . --strict` after touching either manifest. [ADR 0002](./.agents/adr/0002-ship-as-a-claude-code-plugin.md) records why.
 
+The fork marks its own releases as `<upstream version>-sl.N`. When a skill in `stefanlemmen/` or one of the fork's pins changes, set the next version with `npm version <version> --no-git-tag-version`, which updates `package.json` and `package-lock.json`, then run `node scripts/sync-plugin-version.mjs` to copy it into both manifests. After an upstream merge, take upstream's version without a suffix and run the sync script. Don't run `npm run version` in the fork: it drops the suffix and reuses a version upstream already released. Semver ranks `-sl.N` below the upstream version it builds on. Claude Code doesn't mind, because any change to the version string triggers an update, but a client that compares versions may skip the release.
+
 Each skill entry in the top-level `README.md` must link the skill name to its `SKILL.md`.
 
 Each bucket folder has a `README.md` that lists every skill in the bucket with a one-line description, with the skill name linked to its `SKILL.md`. The promoted buckets' `README.md`s and the top-level `README.md` group entries into **User-invoked** and **Model-invoked**; non-promoted bucket `README.md`s (`misc/`, `in-progress/`) use a flat list.
