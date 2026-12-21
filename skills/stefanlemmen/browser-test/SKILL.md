@@ -1,6 +1,6 @@
 ---
 name: browser-test
-description: Lean claude-in-chrome workflow that keeps screenshots and page trees out of the main context. Use before any claude-in-chrome browser work, such as testing a page or flow, checking a UI change in the browser, reproducing a bug in the browser.
+description: Lean claude-in-chrome workflow that keeps screenshots and page trees out of the main context. Use before any claude-in-chrome browser work, such as testing a page or flow, checking a UI change in the browser, or reproducing a bug in the browser.
 ---
 
 Browser output is the heaviest thing in a session: one screenshot or full `read_page` can outweigh the whole task. Keep it in a subagent, and inside the subagent prefer **text probes** over **pixels**.
