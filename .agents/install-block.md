@@ -6,11 +6,11 @@ One install story, one wording. `README.md`, `.changeset/*`, and every page unde
 
 Lead with installs that update themselves. Fall back to skills.sh, labelled "manual updates", only for agents that have no such install. Call a route managed only if it updates without the user running a command. Put any one-time opt-in beside its install command. Never promise "instant".
 
-Every managed route installs from this repo's own marketplace, `.claude-plugin/marketplace.json` and `plugin.json`. Those routes reinstall only when the `version` in `plugin.json` changes. This fork skips the Release workflow and keeps upstream's version, so users get an update when an upstream merge brings in a new `version`.
+Every managed route installs from this repo's own marketplace, `.claude-plugin/marketplace.json` and `plugin.json`. Those routes reinstall only when the `version` in `plugin.json` changes. This fork skips the Release workflow. An upstream merge brings in upstream's `version`, and a change to the fork's own skills or pins raises it to `<upstream version>-sl.N` (see `AGENTS.md`).
 
 | Agent         | Route                            | Updates itself?                                                  |
 | ------------- | -------------------------------- | ---------------------------------------------------------------- |
-| Claude Code   | `@stefanlemmen` marketplace      | Yes, by default                                                  |
+| Claude Code   | `@stefanlemmen` marketplace      | Yes, after a one-time auto-update toggle in `/plugin`            |
 | Codex         | `@stefanlemmen` marketplace      | Yes, at startup, by default                                      |
 | Copilot CLI   | `@stefanlemmen` marketplace      | Yes, after a one-time `autoUpdate: true`                         |
 | VS Code       | Chat: Install Plugin From Source | Yes, daily, by default                                           |
@@ -30,7 +30,7 @@ claude plugin marketplace add stefanlemmen/skills
 claude plugin install stefanlemmen-skills@stefanlemmen
 ```
 
-Updates itself by default.
+Then, once, turn on auto-update for `stefanlemmen` in `/plugin` under Marketplaces.
 
 </canonical-block>
 
